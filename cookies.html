@@ -1,14 +1,16 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-legal>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookies · PeluHora</title>
-<meta name="description" content="Política de cookies de PeluHora: solo almacenamiento técnico, sin publicidad ni seguimiento.">
-<meta name="robots" content="noindex">
+<meta name="description" content="Política de cookies de PeluHora: la web no usa cookies, cuenta las visitas con una analítica sin cookies y la app solo usa almacenamiento técnico.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F6F2EC">
+<meta name="color-scheme" content="light">
 <link rel="stylesheet" href="legal.css">
+<script src="estado.js"></script>
+<script src="analitica.js" defer></script>
 </head>
 <body>
 <!-- Basado en legal/05-aviso-legal-y-cookies.md (parte B). Revisar con el código real del panel antes de publicar. -->
@@ -16,13 +18,18 @@
   <a class="logo" href="./" aria-label="PeluHora, ir al inicio"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#7A4E3A"/><g transform="translate(-1 -2.4)"><path d="M22 22v28" stroke="#F6F2EC" stroke-width="6.5" stroke-linecap="round" fill="none"/><circle cx="34.5" cy="31" r="12.5" stroke="#F6F2EC" stroke-width="6" fill="none"/><path d="M34.5 31l-3.9-3.4M34.5 31l6.6-4.6" stroke="#F3C9A8" stroke-width="2.8" stroke-linecap="round" fill="none"/><circle cx="34.5" cy="31" r="1.9" fill="#F3C9A8"/></g></svg><span>pelu<b>hora</b></span></a>
   <a class="volver" href="./">‹ Volver a la web</a>
 </div></header>
+<div class="borrador" data-borrador role="note"><div><b>Borrador pendiente de revisión legal.</b> Lo marcado <span class="hueco">[así]</span> falta por completar. No es el texto definitivo.</div></div>
 <main>
 <h1>Política de cookies</h1>
 <p class="fecha">Última actualización: <span class="hueco">[FECHA]</span></p>
 
-<h2>Esta web</h2>
-<p><strong>Esta web no usa cookies.</strong> No tiene analítica, publicidad ni seguimiento, así que no hay nada que aceptar.</p>
-<p>La única excepción es <strong>la demo</strong> que se ve en la portada (servida desde <code>demo.peluhora.com</code>): guarda en tu navegador, con almacenamiento local, lo que hagas en ella, para que no se pierda al recargar o al cambiar de vista. No se envía a ningún sitio y se borra con «Empezar de cero» o desde los ajustes de tu navegador. Es técnico y lo pides tú al usar la demo, así que no necesita consentimiento (art. 22.2 de la LSSI).</p>
+<h2>Esta web y la demo</h2>
+<p><strong>Esta web no usa cookies, y la demo tampoco.</strong> No hay publicidad ni seguimiento de una web a otra, así que no hay nada que aceptar.</p>
+<h3>Cómo contamos las visitas</h3>
+<p>Usamos <strong>Umami</strong>, una analítica <strong>sin cookies</strong>, en <code>peluhora.com</code> y en <code>demo.peluhora.com</code>. Nos dice cuántas personas entran, desde qué página o enlace llegan (por ejemplo, el QR de un folleto), con qué tipo de dispositivo y navegador, desde qué país y en qué botones pulsan: WhatsApp, la demo, llamar o el correo, y en la demo, los pasos de la reserva de prueba.</p>
+<p>Umami no guarda nada en tu navegador, no guarda tu dirección IP y no te sigue por otras webs: con estos datos no sabemos quién eres <em>(deducido, según la documentación de Umami)</em>. Como no guarda ni lee nada en tu dispositivo, no necesita tu consentimiento (art. 22.2 de la LSSI) <em>(deducido: pendiente de que lo confirme la gestoría)</em>. Quién es Umami y cuánto tiempo se guardan estos datos, en la <a href="privacidad.html">política de privacidad</a>.</p>
+<h3>Lo que guarda la demo</h3>
+<p><strong>La demo</strong> que se ve en la portada (servida desde <code>demo.peluhora.com</code>): guarda en tu navegador, con almacenamiento local, lo que hagas en ella, para que no se pierda al recargar o al cambiar de vista. Eso no se envía a ningún sitio y se borra con «Empezar de cero» o desde los ajustes de tu navegador. Es técnico y lo pides tú al usar la demo, así que no necesita consentimiento (art. 22.2 de la LSSI).</p>
 
 <h2>La app de PeluHora</h2>
 <p>PeluHora <strong>solo usa cookies y almacenamiento técnicos</strong>, necesarios para que el servicio funcione. No usamos cookies de publicidad, de analítica de terceros ni de seguimiento. Por eso no te pedimos consentimiento, como permite el artículo 22.2 de la LSSI.</p>
@@ -40,11 +47,11 @@
 </table>
 <p>Puedes borrarlo todo desde los ajustes de tu navegador. Si lo haces, tendrás que volver a iniciar sesión o a escribir tus datos.</p>
 <p>Si algún día añadimos cookies que necesiten tu permiso, te lo pediremos antes de usarlas, con «Aceptar» y «Rechazar» al mismo nivel.</p>
-<p>Responsable: Nayara Ramos Casto, <span class="hueco">[CORREO]</span>.</p>
+<p>Responsable: Nayara Ramos Casto, <a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="cookies">hola@peluhora.com</a>.</p>
 </main>
 <footer><div>
   <span class="pie-marca">PeluHora · Hecho en Vila-real</span>
-  <nav aria-label="Información legal"><a href="./">Inicio</a><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html" aria-current="page">Cookies</a></nav>
+  <nav aria-label="Información legal"><a href="./">Inicio</a><a href="condiciones.html">Condiciones</a><a href="cancelacion-y-reembolsos.html">Cancelación y reembolsos</a><a href="contacto.html">Contacto</a><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html" aria-current="page">Cookies</a></nav>
 </div></footer>
 </body>
 </html>

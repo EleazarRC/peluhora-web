@@ -7,13 +7,15 @@
 <meta name="description" content="Esta página no existe. Vuelve a la web de PeluHora, citas online para peluquerías y barberías de Vila-real.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F6F2EC">
+<meta name="color-scheme" content="light">
 <!-- GitHub Pages sirve esta página en cualquier ruta que no exista (/a/b/c), así que aquí las rutas empiezan por «/». -->
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script src="/analitica.js" defer></script>
 <style>
 @font-face{font-family:"DM Sans";font-weight:400;font-display:swap;src:url(/fuentes/DMSans-400.ttf) format("truetype")}
 @font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url(/fuentes/DMSans-700.ttf) format("truetype")}
 @font-face{font-family:"DM Serif Display";font-weight:400;font-display:swap;src:url(/fuentes/DMSerifDisplay-400.ttf) format("truetype")}
-:root{--fondo:#F6F2EC;--tinta:#2B2420;--tinta-2:#62564E;--linea:#E6DDD3;--marca:#7A4E3A;--marca-osc:#5E3A2A;--wa:#1F7A4D}
+:root{color-scheme:light;--fondo:#F6F2EC;--tinta:#2B2420;--tinta-2:#62564E;--linea:#E6DDD3;--marca:#7A4E3A;--marca-osc:#5E3A2A;--wa:#1F7A4D}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--fondo);color:var(--tinta);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
@@ -56,11 +58,11 @@ footer a{color:var(--tinta-2);display:inline-block;padding:12px 8px 12px 0}
   <p>La página que buscas no existe o ha cambiado de sitio. Si buscabas la página de reservas de un salón, pide el enlace en el propio salón.</p>
   <div class="botones">
     <a class="boton principal" href="/">Ir a la web de PeluHora</a>
-    <a class="boton secundario" href="https://demo.peluhora.com/?modo=cliente">Probar la demo</a>
+    <a class="boton secundario" href="https://demo.peluhora.com/?modo=cliente" data-umami-event="Probar la demo" data-umami-event-sitio="404">Probar la demo</a>
   </div>
 </main>
 <footer>
-  <a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/cookies.html">Cookies</a>
+  <a href="/condiciones.html">Condiciones</a> · <a href="/cancelacion-y-reembolsos.html">Cancelación y reembolsos</a> · <a href="/contacto.html">Contacto</a> · <a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/cookies.html">Cookies</a>
 </footer>
 </body>
 </html>

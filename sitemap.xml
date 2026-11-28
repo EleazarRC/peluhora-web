@@ -4,4 +4,15 @@
     <loc>https://peluhora.com/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
+  <!--
+    Las páginas legales NO van al mapa mientras sean borrador (estado.js: BORRADOR = true, con noindex).
+    El día que la gestoría dé el visto bueno y BORRADOR pase a false, quita este comentario
+    (deja solo las <url> de abajo) y pon la fecha de ese día en <lastmod>. LEEME, «Borrador legal y autoalta».
+  <url><loc>https://peluhora.com/condiciones.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://peluhora.com/cancelacion-y-reembolsos.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://peluhora.com/contacto.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://peluhora.com/aviso-legal.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://peluhora.com/privacidad.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://peluhora.com/cookies.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  -->
 </urlset>

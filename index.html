@@ -4,22 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PeluHora · Citas online para peluquerías y barberías en Vila-real y Castellón</title>
-<meta name="description" content="App de citas para peluquerías y barberías de Vila-real, Castellón y la Plana. Tus clientas reservan solas, sin cuenta y sin instalar nada, y el día antes les recordamos la cita. 20 € + IVA al mes, sin permanencia, y te la montamos en tu salón.">
+<meta name="description" content="App de citas para peluquerías y barberías de Vila-real, Castellón y la Plana. Tus clientes reservan solos, sin cuenta y sin instalar nada, y el día antes les recordamos la cita por WhatsApp. 20 € + IVA al mes, sin permanencia, y te la montamos en tu salón.">
 <link rel="canonical" href="https://peluhora.com/">
 <meta name="theme-color" content="#F6F2EC">
+<meta name="color-scheme" content="light">
 <meta name="geo.region" content="ES-CS">
 <meta name="geo.placename" content="Vila-real">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="PeluHora">
-<meta property="og:title" content="PeluHora · Tus clientas piden hora sin llamarte">
+<meta property="og:title" content="PeluHora · Tus clientes piden hora sin llamarte">
 <meta property="og:description" content="Citas online para peluquerías y barberías de Vila-real y Castellón. 20 € + IVA al mes, sin permanencia, primer mes gratis y te la montamos en tu salón. Pruébala en la web.">
 <meta property="og:url" content="https://peluhora.com/">
 <meta property="og:image" content="https://peluhora.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PeluHora: tus clientas piden hora sin llamarte. Un móvil con la página de reservas de un salón de ejemplo.">
+<meta property="og:image:alt" content="PeluHora: tus clientes piden hora sin llamarte. Un móvil con la página de reservas de un salón de ejemplo.">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -69,7 +70,7 @@
       "inLanguage": "es",
       "url": "https://peluhora.com/",
       "image": "https://peluhora.com/img/og.jpg",
-      "description": "Las clientas del salón reservan solas, sin cuenta y sin instalar nada, y el día antes reciben un recordatorio. El equipo ve la agenda en el móvil.",
+      "description": "Los clientes del salón reservan solos, sin cuenta y sin instalar nada, y el día antes reciben un recordatorio por WhatsApp o por correo. El equipo ve la agenda en el móvil.",
       "offers": {
         "@type": "Offer",
         "price": "20.00",
@@ -97,12 +98,15 @@
 </script>
 
 <script>document.documentElement.classList.add('js');</script>
+<script src="estado.js" defer></script>
+<script src="analitica.js" defer></script>
 <style>
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fuentes/DMSans-400.ttf) format("truetype")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fuentes/DMSans-500.ttf) format("truetype")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fuentes/DMSans-700.ttf) format("truetype")}
 @font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(fuentes/DMSerifDisplay-400.ttf) format("truetype")}
 :root{
+  color-scheme:light;
   --fondo:#F6F2EC; --superficie:#FFFFFF; --tinta:#2B2420; --tinta-2:#62564E; --linea:#E6DDD3;
   --marca:#7A4E3A; --marca-osc:#5E3A2A; --marca-texto:#FFFFFF; --marca-suave:#F1E4DA; --melocoton:#F3C9A8;
   --ok:#2F7D5B; --ok-suave:#E3F1EA; --no:#9B3B2E; --aviso:#9A6412; --aviso-suave:#FBF0DC; --wa:#1F7A4D;
@@ -150,6 +154,8 @@ section{padding:72px 0}
 .boton-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -10px rgba(31,122,77,.7)}
 .boton-wa:hover{background:#17603C;color:#fff}
 .botones{display:flex;flex-wrap:wrap;gap:12px}
+.boton[hidden]{display:none}
+.precio .boton-alta{margin-top:22px;width:100%}
 
 /* Cabecera */
 .barra{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
@@ -358,17 +364,17 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
 .precio .lista .icono{color:var(--ok)}
 .extras{margin-top:22px;padding-top:18px;border-top:1px solid var(--linea);color:var(--tinta-2);font-size:.95rem}
 .extras p{margin:0 0 6px}
-.fundadores{position:relative;overflow:hidden;background:var(--marca);color:#fff;border-radius:var(--radio);padding:28px 22px;display:flex;flex-direction:column}
-.fundadores::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(243,201,168,.18);pointer-events:none}
-.plazas{display:flex;align-items:baseline;gap:12px;margin:0 0 6px}
-.plazas b{font-family:var(--fuente-titulo);font-weight:400;font-size:4.2rem;line-height:1;color:var(--melocoton)}
-.plazas span{font-size:1.1rem;font-weight:500}
-.fundadores h3{font-size:1.8rem;margin-bottom:.35em}
-.fundadores .lista .icono{color:var(--melocoton)}
-.fundadores p{color:#F4E9E1}
-.fundadores .boton{margin-top:auto;background:#fff;color:var(--marca)}
-.fundadores .boton:hover{background:var(--marca-suave);color:var(--marca-osc)}
-.fundadores .pequeno{font-size:.92rem;color:#EAD9CD;margin:16px 0 20px}
+.prueba-gratis{position:relative;overflow:hidden;background:var(--marca);color:#fff;border-radius:var(--radio);padding:28px 22px;display:flex;flex-direction:column}
+.prueba-gratis::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(243,201,168,.18);pointer-events:none}
+.cifra-prueba{display:flex;align-items:baseline;gap:12px;margin:0 0 6px}
+.cifra-prueba b{font-family:var(--fuente-titulo);font-weight:400;font-size:4.2rem;line-height:1;color:var(--melocoton)}
+.cifra-prueba span{font-size:1.1rem;font-weight:500}
+.prueba-gratis h3{font-size:1.8rem;margin-bottom:.35em}
+.prueba-gratis .lista .icono{color:var(--melocoton)}
+.prueba-gratis p{color:#F4E9E1}
+.prueba-gratis .boton{margin-top:auto;background:#fff;color:var(--marca)}
+.prueba-gratis .boton:hover{background:var(--marca-suave);color:var(--marca-osc)}
+.prueba-gratis .pequeno{font-size:.92rem;color:#EAD9CD;margin:16px 0 20px}
 
 /* Preguntas */
 .preguntas{max-width:840px;margin:32px auto 0;display:grid;gap:12px}
@@ -441,7 +447,6 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
   <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
   <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
@@ -464,7 +469,7 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       <a href="#precio">Precio</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="boton boton-wa" data-wa href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg><span>WhatsApp</span></a>
+    <a class="boton boton-wa" data-wa data-umami-event="WhatsApp" data-umami-event-sitio="cabecera" href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg><span>WhatsApp</span></a>
   </div>
 </header>
 
@@ -475,15 +480,17 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
   <div class="envoltura">
     <div>
       <span class="chapita"><span class="punto"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg></span>Peluquerías y barberías de Vila-real y la Plana</span>
-      <h1 id="titulo">Tus clientas piden hora <em>sin llamarte</em>.</h1>
-      <p class="entradilla">Reservan solas desde el móvil, también de noche, sin cuenta y sin instalar nada. Tú lo ves al momento en tu agenda y el día antes les recordamos la cita. Y te la dejamos montada en tu salón.</p>
+      <h1 id="titulo">Tus clientes piden hora <em>sin llamarte</em>.</h1>
+      <p class="entradilla">Reservan solos desde el móvil, también de noche, sin cuenta y sin instalar nada. Tú lo ves al momento en tu agenda y el día antes les recordamos la cita por WhatsApp (o por correo). Y te la dejamos montada en tu salón.</p>
       <div class="botones">
-        <a class="boton boton-wa" data-wa href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg>Escríbenos por WhatsApp</a>
-        <a class="boton boton-secundario" href="#demo">Pruébala aquí mismo <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <!-- «Empieza gratis»: oculto mientras estado.js diga BORRADOR = true (LEEME, «Borrador legal y autoalta») -->
+        <a class="boton boton-principal" data-alta data-umami-event="Empieza gratis" data-umami-event-sitio="portada" hidden href="https://panel.peluhora.com/alta">Empieza gratis <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="boton boton-wa" data-wa data-umami-event="WhatsApp" data-umami-event-sitio="portada" href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg>Escríbenos por WhatsApp</a>
+        <a class="boton boton-secundario" href="#demo" data-umami-event="Ver la demo" data-umami-event-sitio="portada">Pruébala aquí mismo <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <ul class="sellos">
         <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>20&nbsp;€ + IVA al mes (24,20&nbsp;€)</li>
-        <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Primer mes gratis, sin tarjeta</li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Primer mes gratis, sin dar la tarjeta</li>
         <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sin permanencia</li>
         <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Montaje en persona</li>
       </ul>
@@ -492,10 +499,10 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     <div id="demo">
       <!-- Pantallas grandes: la demo de verdad dentro de un móvil dibujado -->
       <div class="demo-escritorio">
-        <p class="pista" id="pista-demo"><b>Es la app de verdad:</b> reserva como clienta y pulsa «Así lo ves tú».</p>
+        <p class="pista" id="pista-demo"><b>Es la app de verdad:</b> reserva como cliente y pulsa «Así lo ves tú».</p>
         <div class="selector" role="group" aria-label="Qué vista de la demo quieres ver">
-          <button type="button" data-modo="cliente" aria-pressed="true">Así lo ve tu clienta</button>
-          <button type="button" data-modo="jefe" aria-pressed="false">Así lo ves tú</button>
+          <button type="button" data-modo="cliente" aria-pressed="true" data-umami-event="Demo en la web: vista cliente">Así lo ve tu cliente</button>
+          <button type="button" data-modo="jefe" aria-pressed="false" data-umami-event="Demo en la web: vista jefe">Así lo ves tú</button>
         </div>
         <div class="movil movil-demo">
           <div class="pantalla" id="pantalla-demo">
@@ -503,7 +510,7 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
             <span class="cargando" id="cargando-demo" hidden>Cargando la demo…</span>
           </div>
         </div>
-        <a class="enlace-completa" id="demo-completa" href="https://demo.peluhora.com/?modo=cliente" target="_blank" rel="noopener">Abrir la demo a pantalla completa <svg class="icono" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <a class="enlace-completa" id="demo-completa" href="https://demo.peluhora.com/?modo=cliente" target="_blank" rel="noopener" data-umami-event="Ver la demo" data-umami-event-sitio="pantalla completa">Abrir la demo a pantalla completa <svg class="icono" aria-hidden="true"><use href="#i-external"/></svg></a>
       </div>
 
       <!-- Móvil: un botón grande, sin meter la demo en la página -->
@@ -511,11 +518,11 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
         <img src="img/app-reserva.jpg" srcset="img/app-reserva-480.webp 480w, img/app-reserva.jpg 750w" sizes="88px" width="750" height="1560" alt="" loading="lazy" decoding="async">
         <div>
           <h2>Pruébala en tu móvil</h2>
-          <p>Reserva como si fueras tu clienta y luego mira cómo te llega a la agenda. Es la app de verdad, con un salón inventado.</p>
+          <p>Reserva como si fueras tu cliente y luego mira cómo te llega a la agenda. Es la app de verdad, con un salón inventado.</p>
         </div>
         <div class="acciones">
-          <a class="boton boton-principal" data-demo="cliente" href="https://demo.peluhora.com/?modo=cliente">Probar la demo <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="otro" data-demo="jefe" href="https://demo.peluhora.com/?modo=jefe">Después, mira la agenda del salón ›</a>
+          <a class="boton boton-principal" data-demo="cliente" data-umami-event="Probar la demo" data-umami-event-sitio="portada en el móvil" href="https://demo.peluhora.com/?modo=cliente">Probar la demo <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="otro" data-demo="jefe" data-umami-event="Probar la demo" data-umami-event-sitio="agenda en el móvil" href="https://demo.peluhora.com/?modo=jefe">Después, mira la agenda del salón ›</a>
         </div>
       </div>
     </div>
@@ -546,8 +553,8 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     </div>
     <div class="revela">
       <span class="antetitulo">En un minuto</span>
-      <h2 id="t-video">Del móvil de tu clienta a tu agenda</h2>
-      <p class="entradilla" id="t-video-desc">Un minuto, con voz y subtítulos, con la demo de verdad: así reserva una clienta y así te llega la cita.</p>
+      <h2 id="t-video">Del móvil de tu cliente a tu agenda</h2>
+      <p class="entradilla" id="t-video-desc">Un minuto, con voz y subtítulos, con la demo de verdad: así reserva un cliente y así te llega la cita.</p>
       <ol class="lista-pasos">
         <li>Elige con quién quiere la cita y qué servicio.</li>
         <li>Ve las horas libres, sin llamarte.</li>
@@ -563,22 +570,22 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
   <div class="envoltura">
     <span class="antetitulo">Cómo funciona</span>
     <h2 id="t-como">Tres pasos, y tú sigues cortando</h2>
-    <p class="entradilla">Sin cambiar tu forma de trabajar: las que prefieran llamarte te siguen llamando, y lo apuntas en la misma agenda.</p>
+    <p class="entradilla">Sin cambiar tu forma de trabajar: los que prefieran llamarte te siguen llamando, y lo apuntas en la misma agenda.</p>
     <ol class="pasos">
       <li class="paso revela">
-        <div class="paso-cab"><span class="num" aria-hidden="true">1</span><div><h3>La clienta reserva</h3><p>Abre tu enlace o el QR del escaparate, elige peluquero, servicio, día y hora, y deja su nombre y su teléfono. Sin cuenta y sin instalar nada.</p></div></div>
-        <div class="movil movil-peq"><img src="img/app-horas.jpg" srcset="img/app-horas-480.webp 480w, img/app-horas.jpg 750w" sizes="(min-width:1000px) 270px, 220px" width="750" height="1560" loading="lazy" decoding="async" alt="Captura de la demo: la clienta elige día y hora. Paso 3 de 4, «¿Cuándo te viene bien?», con los días en una tira y las horas libres en botones; está elegida las 18:15."></div>
+        <div class="paso-cab"><span class="num" aria-hidden="true">1</span><div><h3>El cliente reserva</h3><p>Abre tu enlace o el QR del escaparate, elige peluquero, servicio, día y hora, y deja su nombre y su teléfono. Sin cuenta y sin instalar nada.</p></div></div>
+        <div class="movil movil-peq"><img src="img/app-horas.jpg" srcset="img/app-horas-480.webp 480w, img/app-horas.jpg 750w" sizes="(min-width:1000px) 270px, 220px" width="750" height="1560" loading="lazy" decoding="async" alt="Captura de la demo: el cliente elige día y hora. Paso 3 de 4, «¿Cuándo te viene bien?», con los días en una tira y las horas libres en botones; está elegida las 18:15."></div>
       </li>
       <li class="paso revela">
         <div class="paso-cab"><span class="num" aria-hidden="true">2</span><div><h3>Tú lo ves en tu agenda</h3><p>La cita aparece al momento en la columna de quien la atiende. Cada persona del equipo ve la agenda en su móvil, y ese hueco ya no se puede volver a coger.</p></div></div>
         <div class="movil movil-peq"><img src="img/app-agenda.jpg" srcset="img/app-agenda-480.webp 480w, img/app-agenda.jpg 750w" sizes="(min-width:1000px) 270px, 220px" width="750" height="1560" loading="lazy" decoding="async" alt="Captura de la demo: la agenda del salón del jueves 26 de noviembre, con una columna de citas para cada peluquero (Lucía, Dani y Ana) y una línea que marca la hora actual."></div>
       </li>
       <li class="paso revela">
-        <div class="paso-cab"><span class="num" aria-hidden="true">3</span><div><h3>El día antes, le recordamos la cita</h3><p>Le llega un aviso con tu nombre. Si no puede venir, la cambia o la cancela ella misma y el hueco vuelve a quedar libre.</p></div></div>
+        <div class="paso-cab"><span class="num" aria-hidden="true">3</span><div><h3>El día antes, le recordamos la cita</h3><p>Le llega por WhatsApp (o por correo), con el nombre de tu salón. Si no puede venir, la cambia o la cancela él mismo y el hueco vuelve a quedar libre.</p></div></div>
         <div class="movil movil-peq"><img src="img/app-recordatorio.jpg" srcset="img/app-recordatorio-480.webp 480w, img/app-recordatorio.jpg 750w" sizes="(min-width:1000px) 270px, 220px" width="750" height="1560" loading="lazy" decoding="async" alt="Captura de la demo: pantalla de bloqueo de un móvil con el aviso «Mañana tienes cita. Mañana a las 9:00 tienes cita en Peluquería Alba. ¿Cambiar o cancelar?»."></div>
       </li>
     </ol>
-    <p class="fuente" style="margin-top:20px">El recordatorio llega como aviso del móvil, por correo o con la alarma del calendario de la clienta. Si quieres asegurarte de que llega a todas, puedes añadir un bono de SMS (100 por 8&nbsp;€ + IVA).</p>
+    <p class="fuente" style="margin-top:20px">El recordatorio llega por WhatsApp si el cliente marca la casilla al reservar (o la marcas tú al apuntarle la cita). Si no, le llega por correo. Si quieres asegurarte de que llega a todos, puedes añadir un bono de SMS (100 por 8&nbsp;€ + IVA).</p>
   </div>
 </section>
 
@@ -604,8 +611,8 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       <h2 id="t-aqui">Te la montamos en persona, no con un manual</h2>
       <p class="entradilla">PeluHora es un proyecto familiar de Vila-real. Cuando hay una duda, te contesta una persona que conoces, no un chat automático.</p>
       <ul class="montaje">
-        <li><span class="ic"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg></span><div><b>Nos escribes por WhatsApp</b><span>Y quedamos cuando no tengas clientas, sin compromiso.</span></div></li>
-        <li><span class="ic"><svg class="icono" aria-hidden="true"><use href="#i-wrench"/></svg></span><div><b>Vamos a tu salón y la dejamos funcionando</b><span>En 30–45 minutos: equipo, horarios, servicios, tus clientas y las citas que ya tienes dadas. Te llevas tu enlace y tu QR.</span></div></li>
+        <li><span class="ic"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg></span><div><b>Nos escribes por WhatsApp</b><span>Y quedamos cuando no tengas clientes, sin compromiso.</span></div></li>
+        <li><span class="ic"><svg class="icono" aria-hidden="true"><use href="#i-wrench"/></svg></span><div><b>Vamos a tu salón y la dejamos funcionando</b><span>En 30–45 minutos: equipo, horarios, servicios, tus clientes y las citas que ya tienes dadas. Te llevas tu enlace y tu QR.</span></div></li>
         <li><span class="ic"><svg class="icono" aria-hidden="true"><use href="#i-handshake"/></svg></span><div><b>Volvemos a los pocos días</b><span>A ver cómo va y a ajustar lo que haga falta.</span></div></li>
       </ul>
       <p class="nota-pie" style="margin-top:18px">Empezamos por la Plana: Vila-real, Castelló, Burriana, Almassora y alrededores.</p>
@@ -617,14 +624,14 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
 <section id="para-quien" aria-labelledby="t-quien">
   <div class="envoltura">
     <span class="antetitulo">Para quién es</span>
-    <h2 id="t-quien">Para salones de 1 a 5 personas con clientas de siempre</h2>
+    <h2 id="t-quien">Para salones de 1 a 5 personas con clientes de siempre</h2>
     <p class="entradilla">Peluquerías de barrio, unisex, de señora y barberías. Tu página lleva tu nombre, tu logo y tu color, en estilo claro u oscuro.</p>
     <div class="dos-col">
       <div class="tarjeta revela">
         <h3><svg class="icono" aria-hidden="true" style="color:var(--ok)"><use href="#i-check"/></svg>Te va bien si…</h3>
         <ul class="lista lista-si">
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Hoy das las citas por teléfono, WhatsApp o libreta, y el móvil te interrumpe con las manos ocupadas.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Te fallan clientas que se olvidan de la cita.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Te fallan clientes que se olvidan de la cita.</span></li>
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Quieres que cada persona del equipo vea la agenda de todos.</span></li>
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>No tienes tiempo de configurar nada: te lo montamos nosotros.</span></li>
         </ul>
@@ -632,9 +639,9 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       <div class="tarjeta tarjeta-suave revela">
         <h3><svg class="icono" aria-hidden="true" style="color:var(--tinta-2)"><use href="#i-info"/></svg>Lo que no hace (para que lo sepas)</h3>
         <ul class="lista lista-no">
-          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No te trae clientas nuevas: es para que las tuyas reserven y no fallen. Tu página solo enseña tu salón.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No cobra a las clientas ni pide señal.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No manda WhatsApp automáticos.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No te trae clientes nuevos: es para que los tuyos reserven y no fallen. Tu página solo enseña tu salón.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No cobra a los clientes ni pide señal.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No manda publicidad: por WhatsApp solo sale el recordatorio de la cita.</span></li>
           <li><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg><span>No lleva caja, facturas ni stock: solo agenda y reservas, sin líos.</span></li>
         </ul>
       </div>
@@ -649,10 +656,10 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     <h2 id="t-tiene">Lo justo para que funcione, y nada más</h2>
     <div class="rejilla">
       <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-smartphone"/></svg></div><h3>Reserva en unos 5 toques</h3><p>Nombre y teléfono, sin crear cuenta. El móvil los recuerda para la próxima vez.</p></div>
-      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Todo tu equipo, mismo precio</h3><p>Cada persona con su acceso y su horario. Tú, como jefa o jefe, ves y configuras todo.</p></div>
+      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Todo tu equipo, mismo precio</h3><p>Cada persona con su acceso y su horario. Tú, como jefe, ves y configuras todo.</p></div>
       <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-pencil"/></svg></div><h3>Las llamadas, en la misma agenda</h3><p>Apuntas una cita en unos toques y te avisa si choca con otra. Sin dobles reservas.</p></div>
-      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-bell"/></svg></div><h3>Recordatorio el día antes</h3><p>Por aviso del móvil, correo o alarma del calendario. La clienta cambia o cancela con un toque.</p></div>
-      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-link"/></svg></div><h3>Tu enlace y tu QR</h3><p>Algo como <b>tusalon.peluhora.com</b>, para Instagram, Google y el escaparate. Tu clienta lo puede poner en la pantalla del móvil, con tu logo.</p></div>
+      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-bell"/></svg></div><h3>Recordatorio el día antes</h3><p>Por WhatsApp (o por correo). El cliente cambia o cancela con un toque.</p></div>
+      <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-link"/></svg></div><h3>Tu enlace y tu QR</h3><p>Algo como <b>tusalon.peluhora.com</b>, para Instagram, Google y el escaparate. Tu cliente lo puede poner en la pantalla del móvil, con tu logo.</p></div>
       <div class="virtud revela"><div class="chapa"><svg class="icono" aria-hidden="true"><use href="#i-calendar"/></svg></div><h3>Vacaciones y descansos</h3><p>Bloqueas un hueco o una semana y desaparece de la reserva al momento.</p></div>
     </div>
   </div>
@@ -676,13 +683,13 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       </thead>
       <tbody>
         <tr>
-          <th scope="row">La clienta pide hora sola, a cualquier hora</th>
+          <th scope="row">El cliente pide hora solo, a cualquier hora</th>
           <td data-col="Libreta"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>Te escribe o te llama y contestas tú</span></td>
           <td data-col="Apps grandes"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sí</span></td>
           <td data-col="PeluHora" class="nos"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sí, en unos 5 toques</span></td>
         </tr>
         <tr>
-          <th scope="row">La clienta tiene que hacerse una cuenta</th>
+          <th scope="row">El cliente tiene que hacerse una cuenta</th>
           <td data-col="Libreta"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>No</span></td>
           <td data-col="Apps grandes"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>Sí, en Fresha y Booksy</span></td>
           <td data-col="PeluHora" class="nos"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>No: nombre y teléfono</span></td>
@@ -691,7 +698,7 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
           <th scope="row">Recordatorio el día antes</th>
           <td data-col="Libreta"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>A mano, si te acuerdas</span></td>
           <td data-col="Apps grandes"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sí, con SMS incluidos en algunos planes</span></td>
-          <td data-col="PeluHora" class="nos"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sí: aviso, correo o calendario. SMS en bono aparte</span></td>
+          <td data-col="PeluHora" class="nos"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>Sí: por WhatsApp (o por correo). SMS en bono aparte</span></td>
         </tr>
         <tr>
           <th scope="row">Enseña otros salones al lado del tuyo</th>
@@ -700,10 +707,10 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
           <td data-col="PeluHora" class="nos"><span class="marca-si"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg>No: tu página solo enseña tu salón</span></td>
         </tr>
         <tr>
-          <th scope="row">Te trae clientas nuevas</th>
+          <th scope="row">Te trae clientes nuevos</th>
           <td data-col="Libreta"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>No</span></td>
           <td data-col="Apps grandes"><span class="marca-medio"><svg class="icono" aria-hidden="true"><use href="#i-minus"/></svg>Pueden, a veces con comisión: Treatwell, 25 % de la primera reserva</span></td>
-          <td data-col="PeluHora" class="nos"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>No: es para tus clientas de siempre</span></td>
+          <td data-col="PeluHora" class="nos"><span class="marca-no"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg>No: es para tus clientes de siempre</span></td>
         </tr>
         <tr>
           <th scope="row">Cobra con tarjeta o pide señal</th>
@@ -743,9 +750,9 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       <div class="honesto revela">
         <h3><svg class="icono" aria-hidden="true" style="color:var(--marca)"><use href="#i-info"/></svg>Para ser justos</h3>
         <ul class="lista lista-no">
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si trabajas tú sola, Fresha cuesta casi lo mismo que nosotros. La diferencia está en lo demás: la clienta sin cuenta, solo tu salón y alguien de aquí que te la monta.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si trabajas tú solo, Fresha cuesta casi lo mismo que nosotros. La diferencia está en lo demás: el cliente sin cuenta, solo tu salón y alguien de aquí que te la monta.</span></li>
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si ya usas una app y te va bien, no cambies por cambiar.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si lo que buscas son clientas nuevas o cobrar con tarjeta, PeluHora no es para ti.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si lo que buscas son clientes nuevos o cobrar con tarjeta, PeluHora no es para ti.</span></li>
         </ul>
       </div>
     </div>
@@ -756,7 +763,7 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
 <section id="calculadora" class="fondo-blanco" aria-labelledby="t-calc">
   <div class="envoltura">
     <span class="antetitulo">Calculadora</span>
-    <h2 id="t-calc">¿Cuánto te cuestan las clientas que no vienen?</h2>
+    <h2 id="t-calc">¿Cuánto te cuestan los clientes que no vienen?</h2>
     <p class="entradilla">Pon los números de tu salón. Es una cuenta orientativa: te sirve para hacerte una idea, no es una promesa.</p>
 
     <div class="calc">
@@ -803,7 +810,7 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
         <p class="res-frase" id="res-frase" aria-live="polite">Cada mes pierdes unos <strong id="res-pierdes">600 €</strong>; con recordatorios podrías recuperar unos <strong id="res-recuperas">180 €</strong>.</p>
         <p class="res-aviso" id="res-aviso" hidden>Con estos números, los recordatorios solos no pagan la cuota. Lo que más te ahorraría es el tiempo al teléfono.</p>
         <p class="res-precio"><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>PeluHora cuesta <b>24,20&nbsp;€</b> al mes (20&nbsp;€ + IVA).</span></p>
-        <p class="res-nota">No todas las citas perdidas son dinero perdido: a veces llenas el hueco. Y el recordatorio no llega a todas las clientas (en iPhone, solo si instalan la app, dejan su correo o añaden la cita al calendario). El tiempo al teléfono no lo hemos contado.</p>
+        <p class="res-nota">No todas las citas perdidas son dinero perdido: a veces llenas el hueco. Y el recordatorio no llega a todos los clientes (solo a los que dan permiso para el WhatsApp o dejan su correo). El tiempo al teléfono no lo hemos contado.</p>
         <p class="res-cuenta" id="res-cuenta">300 citas × 10 % × 20 € = 600 € al mes · 600 € × 30 % = 180 €</p>
       </div>
     </div>
@@ -823,27 +830,27 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
         <ul class="lista">
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Todo el equipo incluido</b>, seáis los que seáis.</span></li>
           <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Sin permanencia.</b> Te das de baja cuando quieras y te llevas tus datos.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Primer mes gratis, sin tarjeta</b>, contado desde el día que la montamos.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Te la dejamos montada</b> en tu salón en 30–45 minutos: equipo, horarios, servicios, tus clientas y las citas que ya tienes dadas.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Recordatorios incluidos</b> por aviso del móvil, correo y alarma del calendario.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Sin comisiones</b> por reserva ni por clienta.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Te la dejamos montada</b> en tu salón en 30–45 minutos: equipo, horarios, servicios, tus clientes y las citas que ya tienes dadas.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Recordatorio incluido</b> el día antes, por WhatsApp (o por correo).</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Sin comisiones</b> por reserva ni por cliente.</span></li>
         </ul>
         <div class="extras">
-          <p><b>Si quieres, aparte:</b> bono de 100 SMS por 8&nbsp;€ + IVA, sin caducidad, para las clientas a las que no les llegue el aviso.</p>
+          <p><b>Si quieres, aparte:</b> bono de 100 SMS por 8&nbsp;€ + IVA, sin caducidad, para los clientes a los que no les llegue el recordatorio.</p>
           <p><b>Pago anual opcional:</b> 200&nbsp;€ + IVA al año (242&nbsp;€): pagas 10 meses y tienes 12.</p>
         </div>
+        <a class="boton boton-principal boton-alta" data-alta data-umami-event="Empieza gratis" data-umami-event-sitio="precio" hidden href="https://panel.peluhora.com/alta">Empieza gratis <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-      <div class="fundadores revela" id="fundadores">
-        <p class="plazas"><b>15</b><span>plazas de salón fundador</span></p>
-        <h3>Salones fundadores</h3>
-        <p>Buscamos 15 salones de la zona para empezar con nosotros y ayudarnos a mejorarla. Cuando estén cubiertas, se acaba.</p>
+      <div class="prueba-gratis revela" id="prueba">
+        <p class="cifra-prueba"><b>1</b><span>mes gratis para probarla</span></p>
+        <h3>Primer mes gratis, sin dar la tarjeta</h3>
+        <p>Te la montamos en tu salón y la usas un mes con tus clientes de verdad. Después decides.</p>
         <ul class="lista">
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>3 meses gratis</b>, en vez de uno.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span><b>Precio congelado para siempre:</b> 20&nbsp;€ + IVA (24,20&nbsp;€), aunque el precio suba.</span></li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>No pagas nada hasta que funcione en tu salón.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Contado desde el día que la montamos.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Para empezar no te pedimos la tarjeta.</span></li>
+          <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Si no te convence, no pagas nada.</span></li>
         </ul>
-        <p class="pequeno">A cambio, que la uses de verdad y nos cuentes qué mejorar, unos 15 minutos al mes. Pregúntanos cuántas plazas quedan.</p>
-        <a class="boton" href="https://wa.me/34603014391?text=Hola%2C%20me%20interesa%20una%20plaza%20de%20sal%C3%B3n%20fundador%20de%20PeluHora.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-star"/></svg>Quiero una plaza</a>
+        <p class="pequeno">Si sigues, son 20&nbsp;€ + IVA al mes (24,20&nbsp;€), sin permanencia.</p>
+        <a class="boton" data-umami-event="WhatsApp" data-umami-event-sitio="primer mes gratis" href="https://wa.me/34603014391?text=Hola%2C%20quiero%20probar%20PeluHora%20el%20primer%20mes%20gratis.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg>Quiero probarla</a>
       </div>
     </div>
   </div>
@@ -857,27 +864,27 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     <div class="preguntas">
       <details>
         <summary>¿Puedo probarla antes de decidir?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Sí, de dos formas. La demo de esta página es la app de verdad con un salón inventado: reserva como clienta y mira cómo te llega a la agenda. Y cuando te la montamos, el primer mes es gratis y sin tarjeta (tres meses si eres salón fundador).</p></div>
+        <div class="resp"><p>Sí, de dos formas. La demo de esta página es la app de verdad con un salón inventado: reserva como cliente y mira cómo te llega a la agenda. Y cuando te la montamos, el primer mes es gratis, sin dar la tarjeta.</p></div>
       </details>
       <details>
-        <summary>¿Mis clientas tienen que instalar algo o hacerse una cuenta?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>No. Abren tu enlace (desde Instagram, Google, un mensaje o el QR del escaparate), eligen y reservan con su nombre y su teléfono. No tienen que hacerse una cuenta ni descargar nada de ninguna tienda.</p><p>Si quieren, pueden ponerla en la pantalla de inicio del móvil, como una app con tu logo. Así les llegan mejor los avisos.</p></div>
+        <summary>¿Mis clientes tienen que instalar algo o hacerse una cuenta?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+        <div class="resp"><p>No. Abren tu enlace (desde Instagram, Google, un mensaje o el QR del escaparate), eligen y reservan con su nombre y su teléfono. No tienen que hacerse una cuenta ni descargar nada de ninguna tienda.</p><p>Si quieren, pueden ponerla en la pantalla de inicio del móvil, como una app con tu logo, y la próxima vez reservan en un toque.</p></div>
       </details>
       <details>
         <summary>¿Cuánto cuesta de verdad?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>20&nbsp;€ + IVA al mes, que son 24,20&nbsp;€, para todo el salón, seáis los que seáis. No hay comisiones por reserva ni por clienta, ni cuota de alta: el montaje en tu salón va incluido.</p><p>Solo pagas aparte si tú quieres: el bono de 100 SMS por 8&nbsp;€ + IVA. Si prefieres pagar el año entero, son 200&nbsp;€ + IVA (dos meses gratis).</p></div>
+        <div class="resp"><p>20&nbsp;€ + IVA al mes, que son 24,20&nbsp;€, para todo el salón, seáis los que seáis. No hay comisiones por reserva ni por cliente, ni cuota de alta: el montaje en tu salón va incluido.</p><p>Solo pagas aparte si tú quieres: el bono de 100 SMS por 8&nbsp;€ + IVA. Si prefieres pagar el año entero, son 200&nbsp;€ + IVA (dos meses gratis).</p></div>
       </details>
       <details>
-        <summary>¿Y si mis clientas son mayores?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Las que prefieran llamarte, te siguen llamando, y tú les apuntas la cita en la agenda en unos toques. Todo queda en el mismo sitio, así que no se pisan las citas de teléfono con las de internet.</p><p>Para que les llegue el recordatorio, sirve el aviso del móvil, el correo o la alarma del calendario. Si alguna no tiene nada de eso, puedes usar el bono de SMS.</p></div>
+        <summary>¿Y si mis clientes son mayores?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+        <div class="resp"><p>Los que prefieran llamarte, te siguen llamando, y tú les apuntas la cita en la agenda en unos toques. Todo queda en el mismo sitio, así que no se pisan las citas de teléfono con las de internet.</p><p>Al apuntarla, si te dan permiso, marcas la casilla de WhatsApp y el día antes les llega el recordatorio igual. Si no tienen WhatsApp, les llega por correo, y si tampoco tienen correo, puedes usar el bono de SMS.</p></div>
       </details>
       <details>
-        <summary>¿Les llega el recordatorio a todas?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>No siempre, y preferimos decírtelo. En Android llega como aviso del móvil. En iPhone, el aviso solo llega si la clienta pone tu página en la pantalla de inicio; si no, le llega por correo (si lo deja) o con la alarma del calendario, si añade la cita al reservar.</p><p>Para las que no les llegue nada de eso, está el bono de SMS: 100 por 8&nbsp;€ + IVA, sin caducidad.</p></div>
+        <summary>¿Les llega el recordatorio a todos?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+        <div class="resp"><p>No siempre, y preferimos decírtelo. Llega por WhatsApp si el cliente marca la casilla al reservar (o la marcas tú al apuntarle la cita) y su número tiene WhatsApp. Si no, le llega por correo, si lo ha dejado.</p><p>Para los que no les llegue nada de eso, está el bono de SMS: 100 por 8&nbsp;€ + IVA, sin caducidad.</p></div>
       </details>
       <details>
-        <summary>¿Le manda WhatsApp a mis clientas?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Hoy no. El recordatorio va por aviso del móvil, correo o alarma del calendario, y por SMS si coges el bono. Tú puedes seguir usando tu WhatsApp para hablar con ellas como siempre.</p></div>
+        <summary>¿Les manda WhatsApp a mis clientes?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+        <div class="resp"><p>Sí, pero solo el recordatorio del día antes, y solo a quien marca la casilla al reservar. Sale de un número de PeluHora, con el nombre de tu salón dentro, y el cliente puede pedir que no le escribamos más respondiendo BAJA. Nada de publicidad.</p><p>Tú puedes seguir usando tu WhatsApp para hablar con ellos como siempre.</p></div>
       </details>
       <details>
         <summary>¿Necesito ordenador o tablet?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -885,23 +892,23 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
       </details>
       <details>
         <summary>¿Sirve para barberías?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Sí. Tu página puede ir en estilo oscuro, con tu logo y tu color. <a data-demo="barberia" href="https://demo.peluhora.com/?modo=cliente&amp;salon=barberia" target="_blank" rel="noopener">Mira la demo de una barbería</a> (para volver al salón de ejemplo, pulsa «Empezar de cero» en la demo).</p></div>
+        <div class="resp"><p>Sí. Tu página puede ir en estilo oscuro, con tu logo y tu color. <a data-demo="barberia" data-umami-event="Ver la demo" data-umami-event-sitio="barbería" href="https://demo.peluhora.com/?modo=cliente&amp;salon=barberia" target="_blank" rel="noopener">Mira la demo de una barbería</a> (para volver al salón de ejemplo, pulsa «Empezar de cero» en la demo).</p></div>
       </details>
       <details>
         <summary>¿Cuánto se tarda en empezar?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Una visita de 30–45 minutos en tu salón. Nos dices quién trabaja, qué horario tiene cada uno y qué servicios haces, pasamos tus clientas y las citas que ya tienes dadas, y lo dejamos funcionando con tu enlace y tu QR.</p></div>
+        <div class="resp"><p>Una visita de 30–45 minutos en tu salón. Nos dices quién trabaja, qué horario tiene cada uno y qué servicios haces, pasamos tus clientes y las citas que ya tienes dadas, y lo dejamos funcionando con tu enlace y tu QR.</p></div>
       </details>
       <details>
         <summary>¿Y si ya uso otra app?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Si te va bien, no cambies por cambiar. Si quieres probar, te pasamos tus clientas cuando tu app deje exportarlas, y apuntamos en PeluHora las citas que ya tengas dadas para que no lleves dos agendas. El historial antiguo depende de lo que deje sacar tu app, así que no te lo prometemos.</p><p>Y como no hay permanencia, puedes compararlas tranquilamente durante el mes gratis.</p></div>
+        <div class="resp"><p>Si te va bien, no cambies por cambiar. Si quieres probar, te pasamos tus clientes cuando tu app deje exportarlos, y apuntamos en PeluHora las citas que ya tengas dadas para que no lleves dos agendas. El historial antiguo depende de lo que deje sacar tu app, así que no te lo prometemos.</p><p>Y como no hay permanencia, puedes compararlas tranquilamente durante el mes gratis.</p></div>
       </details>
       <details>
         <summary>¿Y si quiero dejarlo?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Lo dejas cuando quieras, con un WhatsApp. No hay permanencia ni penalización, y no se cobra el mes siguiente. Antes de irte, te descargas tus clientas y tus citas.</p></div>
+        <div class="resp"><p>Lo dejas cuando quieras, con un WhatsApp. No hay permanencia ni penalización, y no se cobra el mes siguiente. Antes de irte, te descargas tus clientes y tus citas.</p></div>
       </details>
       <details>
-        <summary>¿Qué pasa con mis datos y los de mis clientas?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
-        <div class="resp"><p>Tus clientas son tuyas. Nosotros solo guardamos sus datos para darte el servicio, y firmamos contigo el contrato que pide la ley de protección de datos (RGPD).</p><p>Los datos están en servidores de la Unión Europea, con copias de seguridad diarias. No los vendemos, no hacemos publicidad con ellos y no hay ningún directorio: en tu página solo sale tu salón.</p></div>
+        <summary>¿Qué pasa con mis datos y los de mis clientes?<svg class="icono" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+        <div class="resp"><p>Tus clientes son tuyos. Nosotros solo guardamos sus datos para darte el servicio, y firmamos contigo el contrato que pide la ley de protección de datos (RGPD).</p><p>Los datos están en servidores de la Unión Europea, con copias de seguridad diarias. No los vendemos, no hacemos publicidad con ellos y no hay ningún directorio: en tu página solo sale tu salón.</p></div>
       </details>
     </div>
   </div>
@@ -913,12 +920,13 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     <div class="caja revela">
       <span class="antetitulo">Hablemos</span>
       <h2 id="t-hablemos">¿Te la enseñamos en tu salón?</h2>
-      <p class="entradilla">Escríbenos por WhatsApp y quedamos cuando no tengas clientas. Sin compromiso: si no te convence, no pasa nada.</p>
+      <p class="entradilla">Escríbenos por WhatsApp y quedamos cuando no tengas clientes. Sin compromiso: si no te convence, no pasa nada.</p>
       <div class="botones">
-        <a class="boton boton-wa" data-wa href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg>Escríbenos por WhatsApp</a>
-        <a class="boton boton-secundario" data-demo="cliente" href="https://demo.peluhora.com/?modo=cliente" target="_blank" rel="noopener">Abrir la demo</a>
+        <a class="boton boton-principal" data-alta data-umami-event="Empieza gratis" data-umami-event-sitio="contacto" hidden href="https://panel.peluhora.com/alta">Empieza gratis <svg class="icono" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="boton boton-wa" data-wa data-umami-event="WhatsApp" data-umami-event-sitio="contacto" href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener"><svg class="icono" aria-hidden="true"><use href="#i-msg"/></svg>Escríbenos por WhatsApp</a>
+        <a class="boton boton-secundario" data-demo="cliente" data-umami-event="Ver la demo" data-umami-event-sitio="contacto" href="https://demo.peluhora.com/?modo=cliente" target="_blank" rel="noopener">Abrir la demo</a>
       </div>
-      <p class="tel">O llámanos al <a href="tel:+34603014391">603 01 43 91</a>.</p>
+      <p class="tel">O llámanos al <a href="tel:+34603014391" data-umami-event="Llamar" data-umami-event-sitio="contacto">603 01 43 91</a>, o escríbenos a <a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="contacto">hola@peluhora.com</a>.</p>
     </div>
   </div>
 </section>
@@ -930,9 +938,13 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
     <div>
       <a class="logo" href="./" aria-label="PeluHora, ir al inicio"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>pelu<b>hora</b></span></a>
       <p>Citas online para peluquerías y barberías · Hecho en Vila-real (Castellón) · © 2026 PeluHora</p>
+      <p><a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="pie">hola@peluhora.com</a> · <a href="tel:+34603014391" data-umami-event="Llamar" data-umami-event-sitio="pie">603 01 43 91</a></p>
     </div>
     <nav aria-label="Información legal">
-      <a data-demo="cliente" href="https://demo.peluhora.com/?modo=cliente">Demo</a>
+      <a data-demo="cliente" data-umami-event="Ver la demo" data-umami-event-sitio="pie" href="https://demo.peluhora.com/?modo=cliente">Demo</a>
+      <a href="condiciones.html">Condiciones</a>
+      <a href="cancelacion-y-reembolsos.html">Cancelación y reembolsos</a>
+      <a href="contacto.html">Contacto</a>
       <a href="aviso-legal.html">Aviso legal</a>
       <a href="privacidad.html">Privacidad</a>
       <a href="cookies.html">Cookies</a>
@@ -941,8 +953,8 @@ input[type=range]:focus-visible{outline:3px solid var(--marca);outline-offset:2p
 </footer>
 
 <div class="barra-fija" id="barra-fija" aria-hidden="true">
-  <a class="boton boton-secundario" data-demo="cliente" href="https://demo.peluhora.com/?modo=cliente" tabindex="-1">Probar la demo</a>
-  <a class="boton boton-wa" data-wa href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener" tabindex="-1">WhatsApp</a>
+  <a class="boton boton-secundario" data-demo="cliente" data-umami-event="Probar la demo" data-umami-event-sitio="barra del móvil" href="https://demo.peluhora.com/?modo=cliente" tabindex="-1">Probar la demo</a>
+  <a class="boton boton-wa" data-wa data-umami-event="WhatsApp" data-umami-event-sitio="barra del móvil" href="https://wa.me/34603014391?text=Hola%2C%20he%20visto%20la%20web%20de%20PeluHora%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.%20Mi%20sal%C3%B3n%20es%3A%20" rel="noopener" tabindex="-1">WhatsApp</a>
 </div>
 
 <script>
