@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Condiciones del servicio · PeluHora</title>
-<meta name="description" content="Condiciones de servicio y de contratación de PeluHora para peluquerías y barberías: precio, prueba gratis, pago, baja, impago y datos.">
+<meta name="description" content="Condiciones del servicio de PeluHora para peluquerías y barberías: precio, prueba gratis, pago, baja, impago, fin del servicio y datos.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F6F2EC">
 <meta name="color-scheme" content="light">
@@ -13,27 +13,24 @@
 <script src="analitica.js" defer></script>
 </head>
 <body>
-<!-- Sale de legal/02-condiciones-servicio-salones.md (borrador del 26-11-2026), adaptado a la web.
-     Donde ANALISIS.md §7 decide otra cosa, manda ANALISIS (n.º 20: borrado a los 90 días; n.º 24: 2 semanas de reintentos;
-     n.º 18: Stripe; n.º 2: peluhora.com). Las diferencias con legal/02 están en el LEEME, para que se corrija allí también.
-     Borrador: revisar con gestoría o abogado antes de publicar. -->
+<!-- Es el texto de legal/02-condiciones-servicio-salones.md (versión 1, del 05-12-2026), el mismo que acepta el salón en el panel,
+     sin las notas internas ni las fuentes. Si cambia el 02, cambia esta página (y la de cancelación). -->
 <header class="barra"><div>
   <a class="logo" href="./" aria-label="PeluHora, ir al inicio"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#7A4E3A"/><g transform="translate(-1 -2.4)"><path d="M22 22v28" stroke="#F6F2EC" stroke-width="6.5" stroke-linecap="round" fill="none"/><circle cx="34.5" cy="31" r="12.5" stroke="#F6F2EC" stroke-width="6" fill="none"/><path d="M34.5 31l-3.9-3.4M34.5 31l6.6-4.6" stroke="#F3C9A8" stroke-width="2.8" stroke-linecap="round" fill="none"/><circle cx="34.5" cy="31" r="1.9" fill="#F3C9A8"/></g></svg><span>pelu<b>hora</b></span></a>
   <a class="volver" href="./">‹ Volver a la web</a>
 </div></header>
-<div class="borrador" data-borrador role="note"><div><b>Borrador pendiente de revisión legal.</b> Lo marcado <span class="hueco">[así]</span> falta por completar o por decidir. No es el texto definitivo.</div></div>
 <main>
 <h1>Condiciones del servicio</h1>
-<p class="fecha">Para peluquerías, barberías y centros. Versión <span class="hueco">[1.0]</span> · Última actualización: <span class="hueco">[FECHA]</span></p>
+<p class="fecha">Para peluquerías y barberías. Versión 1, del 05-12-2026. Son las que el salón acepta en el panel al darse de alta.</p>
 
 <section class="resumen" aria-labelledby="t-resumen">
   <h2 id="t-resumen">En pocas palabras</h2>
   <ul>
     <li><strong>20&nbsp;€ + IVA al mes (24,20&nbsp;€)</strong>, con todo el equipo. O <strong>200&nbsp;€ + IVA al año</strong> (242&nbsp;€), si lo prefieres.</li>
     <li><strong>Primer mes gratis, sin dar la tarjeta.</strong></li>
-    <li><strong>Sin permanencia:</strong> te das de baja cuando quieras y sigues hasta el final de lo que ya pagaste.</li>
-    <li>Si un cobro falla, lo reintentamos <strong>2 semanas</strong>. Si no se paga, la cuenta se <strong>pausa</strong>.</li>
-    <li>Tus datos los descargas cuando quieras. A los <strong>90 días</strong> de la baja o de la pausa, se borran.</li>
+    <li><strong>Sin permanencia:</strong> te das de baja cuando quieras y sigues hasta el final de lo que ya pagaste. En el plan anual, te devolvemos los meses completos que falten.</li>
+    <li>Si un cobro falla, lo reintentamos <strong>7 días</strong>. A los <strong>14 días</strong> sin pagar, la cuenta se <strong>pausa</strong>. A los <strong>90 días</strong> en pausa, se da de baja.</li>
+    <li>Tus datos los descargas cuando quieras. Tras la baja, tienes <strong>30 días</strong> más para descargarlos; después se borran.</li>
   </ul>
   <p>Este resumen es para leerlo rápido. Lo que vale es el texto completo de abajo. Cómo darte de baja y qué pasa con lo pagado, en <a href="cancelacion-y-reembolsos.html">Cancelación y reembolsos</a>.</p>
 </section>
@@ -46,11 +43,11 @@
   <li><a href="#c4">Precio</a></li>
   <li><a href="#c5">Pago y factura</a></li>
   <li><a href="#c6">Bonos de SMS</a></li>
-  <li><a href="#c7">Baja, impago y pausa</a></li>
+  <li><a href="#c7">Baja, impago, pausa y fin del servicio</a></li>
   <li><a href="#c8">Soporte</a></li>
   <li><a href="#c9">Disponibilidad</a></li>
-  <li><a href="#c10">Obligaciones del salón</a></li>
-  <li><a href="#c11">Tus datos al darte de baja</a></li>
+  <li><a href="#c10">Obligaciones del Salón</a></li>
+  <li><a href="#c11">Los datos del Salón al darse de baja</a></li>
   <li><a href="#c12">Protección de datos</a></li>
   <li><a href="#c13">Propiedad intelectual</a></li>
   <li><a href="#c14">Límite de responsabilidad</a></li>
@@ -63,39 +60,41 @@
 </nav>
 
 <h2 id="c1">1. Quién presta el servicio</h2>
-<p>El servicio PeluHora lo presta:</p>
+<p>El servicio lo presta:</p>
 <table class="tabla">
-  <tr><th scope="row">Titular</th><td>Nayara Ramos Casto, trabajadora autónoma</td></tr>
-  <tr><th scope="row">NIF</th><td><span class="hueco">[NIF]</span></td></tr>
-  <tr><th scope="row">Domicilio</th><td><span class="hueco">[CALLE, NÚMERO]</span>, 12540 Vila-real (Castellón)</td></tr>
+  <tr><th scope="row">Titular</th><td>Nayara Ramos Casto</td></tr>
+  <tr><th scope="row">NIF</th><td>54944063F</td></tr>
+  <tr><th scope="row">Domicilio</th><td>Calle Poniente, 48, bajo 1A, 12540 Vila-real (Castellón)</td></tr>
   <tr><th scope="row">Correo</th><td><a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="condiciones">hola@peluhora.com</a></td></tr>
-  <tr><th scope="row">WhatsApp</th><td>603 01 43 91</td></tr>
+  <tr><th scope="row">Teléfono y WhatsApp</th><td>603 01 43 91</td></tr>
 </table>
-<p>En estas condiciones la llamamos <strong>«PeluHora»</strong> o <strong>«nosotros»</strong>.</p>
-<p>El <strong>«Salón»</strong> es la persona o la empresa que da de alta su peluquería, barbería o centro en PeluHora. Quien acepta estas condiciones declara que puede representar al Salón.</p>
+<p>Lo ofrece con dos marcas: <strong>PeluHora</strong>, para peluquerías y barberías, y <strong>MimoHora</strong>, para centros de estética (correo hola@mimohora.com). En adelante, <strong>«PeluHora»</strong> o <strong>«nosotros»</strong>. Todo lo que estas condiciones dicen de PeluHora vale igual para MimoHora, con su nombre, su dirección (<code>nombre.mimohora.com</code>) y su correo.</p>
+<p>El <strong>«Salón»</strong> es la persona o la empresa que da de alta su peluquería, barbería o centro de estética en PeluHora o en MimoHora. Quien acepta estas condiciones declara que puede representar al Salón.</p>
 <p>PeluHora no está pensado para consumidores. Lo contrata el Salón para su negocio.</p>
 
 <h2 id="c2">2. Qué es PeluHora</h2>
 <h3>2.1. Lo que incluye</h3>
 <ul>
-  <li>Una <strong>página de reservas propia</strong> del Salón, con su dirección (<code>nombre.peluhora.com</code>), su nombre, su logo y su color. Sus clientes pueden instalarla en el móvil.</li>
-  <li><strong>Reserva sin cuenta</strong> para los clientes, con nombre y teléfono.</li>
-  <li><strong>Agenda</strong> para el jefe o jefa y para cada peluquero o peluquera, con sus propios accesos.</li>
-  <li><strong>Servicios, horarios, descansos y vacaciones</strong> configurables.</li>
-  <li><strong>Recordatorio</strong> a los clientes el día antes, por WhatsApp si lo permiten al reservar o por correo, y la opción de añadir la cita a su calendario.</li>
-  <li><strong>Exportar los datos</strong> en cualquier momento.</li>
-  <li><strong>Soporte</strong> en el horario del punto 8.</li>
+  <li>una <strong>página de reservas propia</strong> del Salón, con su dirección (<code>nombre.peluhora.com</code>), su nombre, su logo y su color. Sus clientes pueden instalarla en el móvil;</li>
+  <li><strong>reserva sin cuenta</strong> para los clientes, con nombre y teléfono;</li>
+  <li><strong>agenda</strong> para el jefe o jefa y para cada peluquero o peluquera, con sus propios accesos;</li>
+  <li><strong>servicios, horarios, descansos y vacaciones</strong> configurables;</li>
+  <li><strong>confirmaciones y recordatorios</strong> a los clientes por notificación de la app, por correo o por WhatsApp (solo a quien lo acepta), y la opción de añadir la cita a su calendario;</li>
+  <li><strong>exportar los datos</strong> en cualquier momento;</li>
+  <li><strong>soporte</strong> en el horario de la cláusula 8.</li>
 </ul>
+<h3>2.1 bis. Avisos en nombre del Salón</h3>
+<p>El Salón nos autoriza a enviar <strong>en su nombre</strong>, por correo y por WhatsApp, la confirmación, el recordatorio y los cambios de las citas a los clientes que lo acepten. Los mensajes llevan siempre el nombre del Salón. Los de WhatsApp salen de un número común para todos los Salones, con el nombre visible «Eleazar Dev», la marca con la que firmamos nuestras aplicaciones. Nunca enviamos publicidad. El Salón puede marcar en la agenda el permiso de WhatsApp de un cliente que se lo da en persona o por teléfono; si lo hace, responde de que ese permiso es real.</p>
 <h3>2.2. Lo que no incluye</h3>
 <ul>
-  <li>Cobrar a los clientes.</li>
-  <li>La facturación o la caja del Salón.</li>
-  <li>Marketing o envíos publicitarios.</li>
-  <li>Un directorio de salones.</li>
-  <li>Los <strong>SMS</strong>, que se compran aparte en bonos (punto 6).</li>
+  <li>cobrar a los clientes;</li>
+  <li>la facturación o la caja del Salón;</li>
+  <li>marketing o envíos publicitarios;</li>
+  <li>un directorio de salones;</li>
+  <li>los <strong>SMS</strong>, que se compran aparte en bonos (cláusula 6).</li>
 </ul>
 <h3>2.3. Mejoras</h3>
-<p>Podemos mejorar o cambiar funciones. Si quitamos una función importante que el Salón usa, avisaremos con <span class="hueco">[30]</span> días y el Salón podrá darse de baja sin coste.</p>
+<p>Podemos mejorar o cambiar funciones. Si quitamos una función importante que el Salón usa, avisaremos con 30 días y el Salón podrá darse de baja sin coste.</p>
 
 <h2 id="c3">3. Alta y prueba gratis</h2>
 <h3>3.1. El alta</h3>
@@ -109,9 +108,9 @@
 </ul>
 <h3>3.3. Al acabar la prueba</h3>
 <ul>
-  <li>Avisamos al Salón por correo o WhatsApp <span class="hueco">[7]</span> días antes y el último día.</li>
-  <li>Si el Salón añade su forma de pago, la suscripción sigue sin cortes.</li>
-  <li>Si no la añade, la cuenta pasa a <strong>«pausada»</strong> (punto 7.3): los clientes no pueden reservar, pero los datos se guardan <strong>90 días</strong> por si el Salón vuelve. Pasado ese plazo, se borran (punto 11).</li>
+  <li>avisamos al Salón por correo o WhatsApp 7 días antes y el último día;</li>
+  <li>si el Salón añade su forma de pago, la suscripción sigue sin cortes;</li>
+  <li>si no la añade, la cuenta pasa a <strong>«pausada»</strong> (cláusula 7.3): los clientes no pueden reservar, pero los datos se guardan 90 días por si el Salón vuelve. Pasado ese plazo, se da de baja la cuenta y se aplica la cláusula 11 (30 días más para descargar los datos y después se borran).</li>
 </ul>
 
 <h2 id="c4">4. Precio</h2>
@@ -124,98 +123,111 @@
 <p>Los precios no incluyen IVA, que se suma al tipo vigente (hoy, el 21&nbsp;%).</p>
 <h3>4.2. Cambios de precio</h3>
 <ul>
-  <li>Se avisan por correo con <strong>al menos 30 días</strong> de antelación.</li>
-  <li>No afectan al periodo ya pagado.</li>
-  <li>Si el Salón no está de acuerdo, puede darse de baja antes de que se apliquen, sin coste.</li>
+  <li>se avisan por correo con <strong>al menos 30 días</strong> de antelación;</li>
+  <li>no afectan al periodo ya pagado;</li>
+  <li>si el Salón no está de acuerdo, puede darse de baja antes de que se apliquen, sin coste.</li>
 </ul>
 
 <h2 id="c5">5. Pago y factura</h2>
 <h3>5.1. Cuándo se cobra</h3>
 <ul>
-  <li><strong>Plan mensual:</strong> por adelantado, cada mes, el mismo día en que empezó la suscripción de pago.</li>
-  <li><strong>Plan anual:</strong> por adelantado, una vez al año.</li>
+  <li><strong>plan mensual:</strong> por adelantado, cada mes, el mismo día en que empezó la suscripción de pago;</li>
+  <li><strong>plan anual:</strong> por adelantado, una vez al año.</li>
 </ul>
 <h3>5.2. Cómo se cobra</h3>
-<p>Con <strong>tarjeta</strong> o por <strong>domiciliación bancaria SEPA</strong>, a través de nuestro proveedor de pagos, <strong>Stripe</strong>. Los datos de la tarjeta o de la cuenta los guarda Stripe, no PeluHora. En la domiciliación, el Salón firma una <strong>orden de domiciliación</strong> en línea.</p>
+<p>Con <strong>tarjeta</strong> o por <strong>domiciliación bancaria SEPA</strong>, a través de nuestro proveedor de pagos (Stripe). Los datos de la tarjeta o de la cuenta los guarda ese proveedor, no PeluHora. En la domiciliación, el Salón firma una <strong>orden de domiciliación</strong> en línea.</p>
 <h3>5.3. Factura</h3>
 <p>Emitimos una <strong>factura</strong> por cada cobro y se la mandamos al Salón por correo o se la dejamos en su panel. El Salón acepta recibirla en formato electrónico.</p>
 <h3>5.4. Datos de facturación</h3>
-<p>El Salón tiene que tenerlos al día: nombre o razón social, NIF y domicilio.</p>
+<p>El Salón tiene que tenerlos al día (nombre o razón social, NIF y domicilio).</p>
 
 <h2 id="c6">6. Bonos de SMS</h2>
 <h3>6.1. Para qué son</h3>
-<p>Los SMS solo se usan como <strong>recordatorio de respaldo</strong> a los clientes a los que no les llega el WhatsApp ni el correo, y solo si el Salón lo activa.</p>
+<p>Los SMS solo se usan como <strong>recordatorio de respaldo</strong> a los clientes que no reciben notificación ni correo, y solo si el Salón lo activa.</p>
 <h3>6.2. Uso del bono</h3>
 <ul>
-  <li>Un SMS de hasta <span class="hueco">[160]</span> caracteres cuenta como uno.</li>
-  <li>El panel muestra cuántos quedan.</li>
-  <li>Avisamos cuando queden <span class="hueco">[10]</span>.</li>
+  <li>un SMS de hasta 160 caracteres cuenta como uno;</li>
+  <li>el panel muestra cuántos quedan;</li>
+  <li>avisamos cuando queden 10.</li>
 </ul>
-<h3>6.3. SMS sin usar</h3>
-<p><span class="hueco pendiente">[Pendiente de decidir: si los SMS sin usar no caducan mientras la suscripción siga activa, o si caducan a los 12 meses de la compra]</span></p>
-<h3>6.4. SMS sin usar al darse de baja</h3>
-<p><span class="hueco pendiente">[Pendiente de decidir: si los SMS sin usar se devuelven en proporción o no se devuelven]</span></p>
+<h3>6.3. Cuánto duran los SMS no usados</h3>
+<p>No caducan mientras la suscripción siga activa.</p>
+<h3>6.4. Si el Salón se da de baja</h3>
+<p>Los SMS no usados se devuelven en proporción.</p>
 <h3>6.5. Entrega</h3>
 <p>No podemos garantizar que todos los SMS lleguen, porque dependen de las operadoras y de que el teléfono del cliente sea correcto. Un SMS no entregado por un número erróneo cuenta como usado.</p>
 
 <h2 id="c7">7. Sin permanencia, baja, impago y pausa</h2>
 <h3>7.1. Sin permanencia</h3>
-<p>El Salón puede darse de baja <strong>cuando quiera</strong>, desde su panel o escribiéndonos. No hay penalización.</p>
+<p>El Salón puede darse de baja <strong>cuando quiera</strong> desde su panel o escribiéndonos. No hay penalización.</p>
 <h3>7.2. Efecto de la baja</h3>
 <ul>
-  <li><strong>Plan mensual:</strong> la baja tiene efecto <strong>al final del mes ya pagado</strong>. Hasta entonces, el servicio sigue funcionando. <strong>No se devuelve la parte del mes ya empezado</strong>, salvo lo previsto en el punto 9.4.</li>
-  <li><strong>Plan anual:</strong> <span class="hueco">[Pendiente de decidir: si se devuelven los meses completos que falten, calculados a precio mensual (20&nbsp;€ + IVA por cada mes ya usado), o si no se devuelve nada y el servicio sigue hasta el final del año pagado]</span></li>
+  <li><strong>plan mensual:</strong> la baja tiene efecto <strong>al final del mes ya pagado</strong>. Hasta entonces, el servicio sigue funcionando. <strong>No se devuelve la parte del mes ya empezado</strong>, salvo lo previsto en la cláusula 9.4;</li>
+  <li><strong>plan anual:</strong> se devuelven los <strong>meses completos que falten</strong>, calculados a precio mensual (20&nbsp;€ + IVA por cada mes ya usado). Ejemplo: tras 4 meses, se ha usado 80&nbsp;€ + IVA y se devuelven 120&nbsp;€ + IVA.</li>
 </ul>
 <h3>7.3. Impago</h3>
 <ol>
-  <li>Si un cobro falla, <strong>lo reintentamos durante 2 semanas</strong> y avisamos al Salón por correo y WhatsApp. Mientras tanto, el servicio sigue funcionando.</li>
-  <li>Si pasado ese plazo sigue sin pagarse, la cuenta pasa a <strong>«pausada»</strong>:
+  <li>Si un cobro falla, <strong>lo reintentamos</strong> durante 7 días y avisamos al Salón por correo y WhatsApp.</li>
+  <li>Si a los 14 días sigue sin pagarse, la cuenta pasa a <strong>«pausada»</strong>:
     <ul>
       <li>los clientes <strong>no pueden reservar en línea</strong>: la página muestra el teléfono del Salón;</li>
-      <li>el panel queda en <strong>solo lectura</strong>, y el Salón puede ver su agenda y <strong>exportar sus datos</strong>;</li>
+      <li>el panel queda en <strong>solo lectura</strong> y el Salón puede ver su agenda y <strong>exportar sus datos</strong>;</li>
       <li>las citas ya reservadas se mantienen, pero no se mandan recordatorios.</li>
     </ul>
   </li>
   <li>Al pagar, la cuenta <strong>se reactiva</strong> en el momento.</li>
-  <li>Si la cuenta sigue pausada <strong>90 días</strong>, se da de baja y se aplica el punto 11.</li>
+  <li>Si la cuenta sigue pausada 90 días, se da de baja y se aplica la cláusula 11.</li>
 </ol>
-<h3>7.4. Recibos devueltos</h3>
-<p>Si el Salón devuelve un recibo domiciliado que se debía, se trata como un impago desde ese momento. Podemos cobrar los gastos bancarios de la devolución, de <span class="hueco">[hasta 3&nbsp;€]</span>.</p>
+<h3>7.4. Devoluciones de recibos</h3>
+<p>Si el Salón devuelve un recibo domiciliado que se debía, se trata como un impago. Podemos cobrar los gastos bancarios de la devolución, de hasta 3&nbsp;€.</p>
 <h3>7.5. Baja por nuestra parte</h3>
-<p>Podemos dar de baja a un Salón, con aviso previo de <span class="hueco">[15]</span> días, si:</p>
+<p>Podemos dar de baja a un Salón, con aviso previo de 15 días, si:</p>
 <ul>
   <li>usa PeluHora para algo ilegal;</li>
   <li>introduce datos de salud o datos de personas sin legitimación;</li>
-  <li>intenta acceder a datos de otros salones;</li>
+  <li>intenta acceder a datos de otros Salones;</li>
   <li>o incumple estas condiciones de forma grave.</li>
 </ul>
 <p>Si el incumplimiento pone en riesgo el servicio o los datos, podemos suspender la cuenta de inmediato y explicarle después el motivo.</p>
+<h3>7.6. Fin del servicio</h3>
+<p>Si dejamos de prestar PeluHora a todos los salones:</p>
+<ul>
+  <li>avisaremos al Salón por correo con <strong>al menos 30 días</strong> de antelación;</li>
+  <li>hasta esa fecha, el servicio sigue funcionando y <strong>no se cobra ningún mes más</strong>;</li>
+  <li>en el <strong>plan anual</strong>, se devuelven los meses completos que falten, calculados como en la cláusula 7.2; y los <strong>SMS no usados</strong>, en proporción;</li>
+  <li>durante el aviso y <strong>30 días después</strong>, el Salón puede <strong>descargar todos sus datos</strong> desde su panel (cláusula 11.1). Pasado ese plazo, los borramos como dice la cláusula 11.2.</li>
+</ul>
+<p>Esto no se aplica si PeluHora pasa a otra persona o sociedad que sigue dando el servicio (cláusula 16.2).</p>
 
 <h2 id="c8">8. Soporte</h2>
+<h3>8.1. Canal</h3>
+<p>WhatsApp <a href="https://wa.me/34603014391" rel="noopener" data-umami-event="WhatsApp" data-umami-event-sitio="condiciones">603 01 43 91</a> y correo <a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="condiciones">hola@peluhora.com</a>.</p>
+<h3>8.2. Horario</h3>
+<p>De lunes a viernes, de 9:00 a 20:00, salvo festivos nacionales y de la Comunitat Valenciana.</p>
+<h3>8.3. Fines de semana y festivos</h3>
+<p><strong>No hay soporte en fin de semana ni festivos.</strong> Los problemas técnicos complejos pueden resolverse en la franja de tarde, de 19:00 a 22:00.</p>
+<h3>8.4. Lo que entra y lo que no</h3>
 <ul>
-  <li><strong>Canal:</strong> WhatsApp 603 01 43 91 y correo <a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="condiciones">hola@peluhora.com</a>.</li>
-  <li><strong>Horario:</strong> de lunes a viernes, de <span class="hueco">[9:00]</span> a <span class="hueco">[20:00]</span>, salvo festivos nacionales y de la Comunitat Valenciana.</li>
-  <li><strong>No hay soporte en fin de semana ni en festivos.</strong> Los problemas técnicos complejos pueden resolverse en la franja de tarde, de <span class="hueco">[19:00]</span> a <span class="hueco">[22:00]</span>.</li>
   <li><strong>Lo que entra:</strong> dudas de uso, cambios de configuración, ayuda para importar clientes y errores de la aplicación.</li>
-  <li><strong>Lo que no entra:</strong> formación de nuevos empleados más allá de <span class="hueco">[una]</span> sesión, desarrollos a medida ni problemas de los equipos o de la conexión a internet del Salón.</li>
+  <li><strong>Lo que no entra:</strong> formación de nuevos empleados más allá de una sesión, desarrollos a medida ni problemas de los equipos o de la conexión a internet del Salón.</li>
 </ul>
 
 <h2 id="c9">9. Disponibilidad del servicio</h2>
 <h3>9.1. Objetivo</h3>
-<p>Que PeluHora esté disponible el <span class="hueco">[99]</span>&nbsp;% del tiempo cada mes. Es un <strong>objetivo, no una garantía</strong>: un servicio en internet puede fallar por causas propias o ajenas.</p>
+<p>Que PeluHora esté disponible el <strong>99&nbsp;% del tiempo cada mes</strong>. Es un <strong>objetivo, no una garantía</strong>. Un servicio en internet puede fallar por causas propias o ajenas.</p>
 <h3>9.2. Mantenimientos</h3>
-<p>Los programados se hacen, siempre que se pueda, de noche (de <span class="hueco">[0:00]</span> a <span class="hueco">[7:00]</span>) y con aviso si van a durar más de <span class="hueco">[30]</span> minutos.</p>
+<p>Los programados se hacen, siempre que se pueda, de noche (de 0:00 a 7:00) y con aviso si van a durar más de 30 minutos.</p>
 <h3>9.3. Si hay una caída</h3>
-<p>La restablecemos lo antes posible dentro del horario del punto 8. <strong>Durante una caída, el Salón debe atender las citas por teléfono</strong>, como lo haría sin la app.</p>
+<p>La restablecemos lo antes posible dentro del horario de la cláusula 8. <strong>Durante una caída, el Salón debe atender las citas por teléfono</strong>, como lo haría sin la app.</p>
 <h3>9.4. Compensación</h3>
-<p>Si en un mes la disponibilidad baja del <span class="hueco">[97]</span>&nbsp;% por causas imputables a nosotros, el Salón puede pedir, en los 30 días siguientes, un <strong>descuento del <span class="hueco">[50]</span>&nbsp;% de la cuota de ese mes</strong> en la siguiente factura. Es la <strong>única compensación</strong> por falta de disponibilidad.</p>
+<p>Si en un mes la disponibilidad baja del 97&nbsp;% por causas imputables a nosotros, el Salón puede pedir, en los 30 días siguientes, un <strong>descuento del 50&nbsp;% de la cuota de ese mes</strong> en la siguiente factura. Es la <strong>única compensación</strong> por falta de disponibilidad.</p>
 <h3>9.5. No cuentan como caída</h3>
 <ul>
-  <li>Los fallos de la conexión o de los equipos del Salón o de sus clientes.</li>
-  <li>Los de Apple, Google, el navegador o las operadoras (notificaciones y SMS).</li>
-  <li>Los casos de fuerza mayor.</li>
-  <li>Los ataques que no se puedan evitar con medidas razonables.</li>
-  <li>Las suspensiones por impago.</li>
+  <li>los fallos de la conexión o de los equipos del Salón o de sus clientes;</li>
+  <li>los de Apple, Google, el navegador o las operadoras (notificaciones y SMS);</li>
+  <li>los casos de fuerza mayor;</li>
+  <li>los ataques que no se puedan evitar con medidas razonables;</li>
+  <li>las suspensiones por impago.</li>
 </ul>
 
 <h2 id="c10">10. Obligaciones del Salón</h2>
@@ -223,75 +235,80 @@
 <ol>
   <li><strong>Guardar sus contraseñas</strong> y las de su equipo, y avisarnos si cree que alguien ha entrado sin permiso.</li>
   <li><strong>Dar acceso solo a su personal</strong>, y retirarlo cuando alguien deje de trabajar en el Salón.</li>
-  <li><strong>Informar a sus clientes</strong> con la política de privacidad que le facilitamos, que va a nombre del Salón.</li>
+  <li><strong>Informar a sus clientes</strong> con la política de privacidad que le facilitamos para su página de reservas, que va a nombre del Salón.</li>
   <li><strong>Tener derecho a usar los datos</strong> que importe (por ejemplo, la lista de clientes de su agenda anterior) y no importar datos de personas que no sean sus clientes.</li>
   <li><strong>No apuntar datos de salud</strong> (alergias, problemas de la piel o del cuero cabelludo) ni otros datos especialmente protegidos en las notas.</li>
-  <li><strong>No usar PeluHora</strong> para mandar publicidad, ni para nada ilegal o que perjudique a otros salones o al servicio.</li>
+  <li><strong>No usar PeluHora</strong> para mandar publicidad, ni para nada ilegal o que perjudique a otros Salones o al servicio.</li>
   <li><strong>Revisar su configuración</strong> (servicios, duraciones y horarios), de la que depende lo que se ofrece a los clientes.</li>
 </ol>
 
-<h2 id="c11">11. Los datos del Salón al darse de baja</h2>
+<h2 id="c11">11. Datos del Salón al darse de baja</h2>
 <h3>11.1. Exportar</h3>
 <p>El Salón puede <strong>descargar sus datos</strong> (clientes, citas y servicios, en CSV) en cualquier momento, también con la cuenta pausada.</p>
-<h3>11.2. Después de la baja o de la pausa</h3>
-<p>Mantenemos los datos <strong>90 días</strong> desde la baja o desde que la cuenta pasa a pausada, para que el Salón los pueda descargar o volver. Pasado ese plazo, <strong>los borramos</strong> del servidor. Las copias de seguridad se borran solas en otros 30 días como máximo.</p>
+<h3>11.2. Después de la baja</h3>
+<p>Mantenemos los datos <strong>30 días</strong> para que el Salón los pueda descargar o volver. Pasado ese plazo, <strong>los borramos</strong> del servidor. Las copias de seguridad se borran solas en otros 30 días como máximo.</p>
 <h3>11.3. Lo que obliga la ley</h3>
-<p>Solo conservamos lo que nos obligue la ley; por ejemplo, las <strong>facturas</strong>, durante los plazos fiscales.</p>
+<p>Solo conservamos lo que nos obligue la ley (por ejemplo, las <strong>facturas</strong>, durante los plazos fiscales).</p>
 <h3>11.4. Más detalles</h3>
-<p>En el <strong>contrato de encargo del tratamiento</strong> (punto 12).</p>
+<p>En el <strong>contrato de encargo del tratamiento</strong>.</p>
 
 <h2 id="c12">12. Protección de datos</h2>
-<ul>
-  <li><strong>El Salón es el responsable</strong> de los datos de sus clientes y de su equipo. <strong>PeluHora es el encargado del tratamiento</strong> y trata esos datos solo para dar el servicio y siguiendo sus instrucciones.</li>
-  <li>Al aceptar estas condiciones, el Salón acepta también el <strong>contrato de encargo del tratamiento</strong>, que forma parte de ellas y se le enseña antes de aceptar.</li>
-  <li>Los datos de las personas del Salón que usan el panel y los de facturación los trata PeluHora <strong>como responsable</strong>, según su <a href="privacidad.html">política de privacidad</a>.</li>
-</ul>
+<h3>12.1. Quién es quién</h3>
+<p><strong>El Salón es el responsable</strong> de los datos de sus clientes y de su equipo. <strong>PeluHora es el encargado del tratamiento</strong> y trata esos datos solo para dar el servicio y siguiendo sus instrucciones.</p>
+<h3>12.2. Contrato de encargo</h3>
+<p>Al aceptar estas condiciones, el Salón acepta también el <strong>contrato de encargo del tratamiento</strong> que se enseña junto a estas condiciones y forma parte de ellas.</p>
+<h3>12.3. Datos de los que somos responsables</h3>
+<p>Los datos de las personas del Salón que usan el panel y los de facturación los trata PeluHora <strong>como responsable</strong>, según la <a href="privacidad.html">política de privacidad</a> publicada en peluhora.com/privacidad.</p>
 
 <h2 id="c13">13. Propiedad intelectual</h2>
-<ul>
-  <li><strong>La aplicación PeluHora</strong>, su código, su diseño y su marca pertenecen a sus titulares. PeluHora la explota bajo licencia de su autor.</li>
-  <li><strong>El Salón recibe un derecho de uso</strong> no exclusivo e intransferible, mientras dure la suscripción, solo para su negocio. No puede copiarla, modificarla ni revenderla.</li>
-  <li><strong>El logo, las fotos y los textos del Salón son suyos.</strong> Nos autoriza a mostrarlos en su página de reservas mientras dure la suscripción.</li>
-  <li><strong>La firma «Reservas con PeluHora»</strong> aparece en pequeño al pie de la página de cada Salón.</li>
-  <li><strong>Uso como referencia:</strong> solo podemos mencionar al Salón como cliente en nuestra web o en nuestros folletos si nos da permiso, <span class="hueco">[con una casilla aparte en el alta / por escrito]</span>.</li>
-</ul>
+<h3>13.1. La aplicación</h3>
+<p><strong>La aplicación</strong>, su código y su diseño son de su autor, que nos ha cedido por escrito el derecho a explotarla. Las marcas PeluHora y MimoHora son nuestras.</p>
+<h3>13.2. Derecho de uso</h3>
+<p><strong>El Salón recibe un derecho de uso</strong> no exclusivo e intransferible, mientras dure la suscripción, solo para su negocio. No puede copiarla, modificarla ni revenderla.</p>
+<h3>13.3. Lo que es del Salón</h3>
+<p><strong>El logo, las fotos y los textos del Salón son suyos.</strong> Nos autoriza a mostrarlos en su página de reservas mientras dure la suscripción.</p>
+<h3>13.4. Firma</h3>
+<p><strong>La firma «Reservas con PeluHora»</strong> aparece en pequeño al pie de la página de cada Salón.</p>
+<h3>13.5. Uso como referencia</h3>
+<p>Solo podemos mencionar al Salón como cliente en nuestra web o en nuestros folletos si nos da permiso por escrito (vale un correo o un WhatsApp).</p>
 
 <h2 id="c14">14. Límite de responsabilidad</h2>
 <h3>14.1. Lo que asumimos</h3>
-<p>Respondemos de los daños que causemos por no cumplir estas condiciones, con los límites de este punto.</p>
+<p>Respondemos de los daños que causemos por no cumplir estas condiciones, con los límites de esta cláusula.</p>
 <h3>14.2. Límite de cantidad</h3>
-<p>La responsabilidad total de PeluHora frente al Salón, por todos los conceptos, no supera <strong>lo que el Salón nos haya pagado en los 12 meses anteriores</strong> al hecho que causa el daño.</p>
+<p>La responsabilidad total de PeluHora frente al Salón, por todos los conceptos, no supera <strong>lo que el Salón nos haya pagado en los 12 meses anteriores</strong> al hecho que causa el daño <strong>o 300&nbsp;€, lo que sea mayor</strong>.</p>
 <h3>14.3. No respondemos de</h3>
 <ul>
   <li>el <strong>lucro cesante</strong> o la pérdida de negocio, de clientes o de oportunidades;</li>
   <li>los <strong>clientes que no se presentan</strong> o que cancelan;</li>
-  <li>los recordatorios que no llegan por causas ajenas (punto 9.5);</li>
+  <li>los recordatorios que no llegan por causas ajenas (cláusula 9.5);</li>
   <li>los errores causados por una mala configuración del Salón;</li>
   <li>las decisiones que tome el Salón con la información de la app.</li>
 </ul>
 <h3>14.4. Lo que no se limita</h3>
-<p>Este punto <strong>no limita</strong> la responsabilidad por <strong>dolo o negligencia grave</strong>, ni la que la ley no permita limitar (art. 1102 del Código Civil).</p>
+<p>Esta cláusula <strong>no limita</strong> la responsabilidad por <strong>dolo o negligencia grave</strong>, ni la que la ley no permita limitar (art. 1102 del Código Civil).</p>
 <h3>14.5. Plazo para reclamar</h3>
-<p>El Salón tiene que comunicarnos por escrito cualquier reclamación en los <span class="hueco">[6]</span> meses siguientes a conocer el hecho.</p>
+<p>El Salón tiene que comunicarnos por escrito cualquier reclamación en los 6 meses siguientes a conocer el hecho.</p>
 
 <h2 id="c15">15. Cambios en estas condiciones</h2>
-<ul>
-  <li>Podemos cambiar estas condiciones. Avisaremos por correo <strong>con al menos 30 días</strong> de antelación, salvo que el cambio lo exija una ley con un plazo menor.</li>
-  <li>Si el Salón no está de acuerdo, puede <strong>darse de baja sin coste</strong> antes de que se apliquen. Si sigue usando el servicio después de esa fecha, acepta las nuevas condiciones.</li>
-  <li>Las versiones anteriores están disponibles en <span class="hueco">[dirección del historial de versiones]</span>.</li>
-</ul>
+<h3>15.1. Aviso</h3>
+<p>Podemos cambiar estas condiciones. Avisaremos por correo <strong>con al menos 30 días</strong> de antelación, salvo que el cambio lo exija una ley con un plazo menor.</p>
+<h3>15.2. Si no está de acuerdo</h3>
+<p>Si el Salón no está de acuerdo, puede <strong>darse de baja sin coste</strong> antes de que se apliquen. Si sigue usando el servicio después de esa fecha, acepta las nuevas condiciones.</p>
+<h3>15.3. Versiones anteriores</h3>
+<p>Se pueden pedir en cualquier momento a <a href="mailto:hola@peluhora.com" data-umami-event="Correo" data-umami-event-sitio="condiciones">hola@peluhora.com</a>.</p>
 
 <h2 id="c16">16. Cesión del contrato</h2>
-<ul>
-  <li><strong>El Salón</strong> no puede ceder este contrato sin nuestro permiso, salvo si traspasa su negocio. En ese caso, nos avisa y el nuevo titular acepta estas condiciones.</li>
-  <li><strong>PeluHora</strong> puede <strong>ceder este contrato</strong> a otra persona o sociedad que continúe el servicio en las mismas condiciones (por ejemplo, si el negocio pasa a una sociedad limitada). Avisará al Salón con al menos <span class="hueco">[30]</span> días, y el Salón podrá darse de baja sin coste si no está de acuerdo.</li>
-</ul>
+<h3>16.1. Por parte del Salón</h3>
+<p><strong>El Salón</strong> no puede ceder este contrato sin nuestro permiso, salvo si traspasa su negocio. En ese caso, nos avisa y el nuevo titular acepta estas condiciones.</p>
+<h3>16.2. Por nuestra parte</h3>
+<p><strong>PeluHora</strong> puede <strong>ceder este contrato</strong> a otra persona o <strong>sociedad</strong> que continúe el servicio en las mismas condiciones (por ejemplo, si el negocio pasa a una sociedad limitada). Avisará al Salón con al menos 30 días, y el Salón podrá darse de baja sin coste si no está de acuerdo.</p>
 
 <h2 id="c17">17. Comunicaciones</h2>
-<p>Las comunicaciones de este contrato se hacen <strong>por correo electrónico</strong>, al correo del Salón que figura en su cuenta y al nuestro del punto 1. El WhatsApp sirve para el soporte del día a día.</p>
+<p>Las comunicaciones de este contrato se hacen <strong>por correo electrónico</strong>, al correo del Salón que figura en su cuenta y al nuestro de la cláusula 1. El WhatsApp sirve para el soporte del día a día.</p>
 
 <h2 id="c18">18. Ley y tribunales</h2>
-<p>Este contrato se rige por la <strong>ley española</strong>. Para cualquier conflicto, las partes se someten a los juzgados y tribunales de <span class="hueco">[Castellón de la Plana]</span>.</p>
+<p>Este contrato se rige por la <strong>ley española</strong>. Para cualquier conflicto, las partes se someten a los juzgados y tribunales de <strong>Castellón de la Plana</strong>.</p>
 
 <h2 id="c19">19. Aceptación</h2>
 <p>Al marcar la casilla «He leído y acepto las condiciones del servicio y el contrato de encargo del tratamiento», el Salón acepta este contrato. Le mandamos una <strong>confirmación por correo</strong> con una copia, y guardamos la fecha, la hora, la versión y el usuario que lo aceptó (art. 28 de la LSSI).</p>
